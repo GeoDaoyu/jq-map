@@ -19,11 +19,11 @@ define('modules/basemapGallery/BasemapGallery', [
 
   Widget.prototype = {
     init: function () {
-      this.constructHTML(this.basemap);
+      this.generateHtml(this.basemap);
       this.bindStyle();
       this.bindEvent();
     },
-    constructHTML: function (basemapArr) {
+    generateHtml: function (basemapArr) {
       const data = {
         items: basemapArr
       };
@@ -75,8 +75,8 @@ define('modules/basemapGallery/BasemapGallery', [
      * @param {string} type 
      * 实现逻辑
      * 1.根据type在配置文件中寻找type===title的一项,赋值给showLayer
-     * 2.根据showLayer，取出图层的id号，存入数组
-     * 3.遍历底图的basemap，含有这一项的visible都改为true，不含的都改为false
+     * 2.根据showLayer，取出图层的id号，存入数组showLayerIds中
+     * 3.遍历底图的basemap的id，如果被包含在showLayerIds中，visible改为true，不包含为false
      */
     changeBasemap: function (type) {
       const showLayer = this.basemap.find(function (value) {

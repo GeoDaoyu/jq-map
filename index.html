@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="images/favicon.ico">
+  <title>jq-map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="stylesheet" href="libs/bootstrap-3.3.7/css/bootstrap.min.css">
+  <link rel="stylesheet" href="libs/font-awesome-4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="libs/arcgis_js_api/library/4.10/esri/css/main.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+  <script src="app/config/config.js"></script>
+  <script src="app/config/dojoConfig.js"></script>
+  <script src="libs/jquery-3.3.1.min.js"></script>
+  <script src="libs/bootstrap-3.3.7/js/bootstrap.min.js"></script>
+  <script src="libs/arcgis_js_api/library/4.10/init.js"></script>
+
+  <div id="view-container">
+    <div id="map">
+    </div>
+  </div>
+  <script>
+    require([
+        'system/InitSystem',
+        'dojo/domReady!'
+      ],
+      function (InitSystem) {
+        new InitSystem();
+      }
+    );
+  </script>
+</body>
+
+</html>

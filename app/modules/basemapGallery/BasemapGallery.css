@@ -1,0 +1,64 @@
+#basemap-wrapper {
+    position: absolute;
+    bottom: 0;
+    right: 0
+  }
+  
+  #basemap {
+    height: 80px;
+    cursor: pointer;
+    -webkit-transition-property: width, background-color;
+    transition-property: width, background-color;
+    -webkit-transition-duration: .4s;
+    transition-duration: .4s;
+  }
+  
+  .expand #basemap {
+    background-color: #fff;
+    background-color: rgba(255, 255, 255, .8)
+  }
+  
+  .expand #basemap .basemapCard {
+    border: 1px solid rgba(255, 255, 255, 0);
+  }
+  
+  .expand #basemap .basemapCard.active {
+    border: 1px solid #3385FF
+  }
+  
+  #basemap .basemapCard {
+    height: 60px;
+    width: 86px;
+    position: absolute;
+    border-radius: 2px;
+    top: 10px;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border: 1px solid rgba(153, 153, 153, .42);
+    -webkit-transition-property: right, background-image;
+    transition-property: right, background-image;
+    -webkit-transition-duration: .4s;
+    transition-duration: .4s
+  }
+  
+  #basemap .basemapCard span {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: inline-block;
+    padding: 3px 3px 2px 4px;
+    font-size: 12px;
+    /* height: 12px; */
+    line-height: 12px;
+    color: #FFF;
+    border-top-left-radius: 2px
+  }
+  
+  #basemap .basemapCard.active span,
+  #basemap .basemapCard:hover span {
+    background-color: #3385FF
+  }
+  
+  #basemap .basemapCard:hover {
+    border: 1px solid #3385FF
+  }

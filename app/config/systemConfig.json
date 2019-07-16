@@ -1,7 +1,0 @@
-{
-  "functions": [{
-    "code": "BasemapGallery",
-    "uri": "modules/basemapGallery/BasemapGallery",
-    "name": "底图切换"
-  }]
-}

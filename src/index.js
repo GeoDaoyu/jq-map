@@ -1,0 +1,28 @@
+define('src/index', [
+  'pages/Map/index',
+  'dojo/_base/lang',
+  'css!src/css/index'
+], function (OneMap, lang) {
+  var Widget = function (options) {
+    this.options = $.extend({}, options);
+    this._init();
+  };
+  Widget.prototype = {
+    _init: function () {
+      var that = this;
+      window.Plat.mapView = new OneMap().mapView;
+      window.Plat.mapView.when(function () {
+        that._initPages();
+      });
+    },
+    _initPages: function () {
+      var pages = window.Plat.pages;
+      $.each(pages, function (i, item) {
+        require([item.uri + '/index'], lang.hitch(this, function (Widget) {
+          new Widget();
+        }));
+      });
+    }
+  }
+  return Widget;
+});

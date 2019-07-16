@@ -1,4 +1,4 @@
-define('modules/Map', [
+define('pages/Map/index', [
   "esri/layers/TileLayer",
   "esri/layers/VectorTileLayer",
   "esri/Map",
@@ -6,16 +6,35 @@ define('modules/Map', [
   "esri/views/MapView",
   "esri/geometry/SpatialReference",
   "esri/layers/support/TileInfo",
-  "esri/geometry/Point"
-], function (TileLayer, VectorTileLayer, Map, WebTileLayer, MapView, SpatialReference, TileInfo, Point) {
+  "esri/geometry/Point",
+  "template",
+  "text!pages/Map/index.art",
+  "css!pages/Map/index"
+], function (TileLayer, VectorTileLayer, Map, 
+  WebTileLayer, MapView, SpatialReference, 
+  TileInfo, Point, template, 
+  Tpl) {
   var Widget = function (options) {
     this.options = $.extend({}, options);
-    this.basemap = window.Config.basemap;
+    this.domId = 'map';
+    this.basemap = window.Plat.basemap;
     this._init();
   };
 
   Widget.prototype = {
     _init: function () {
+      this._render();
+      this._initMap();
+    },
+    _render: function () {
+      var data = {
+        domId: this.domId
+      }
+      var render = template.compile(Tpl);
+      var html = render(data);
+      $("#root").append(html);
+    },
+    _initMap: function () {
       var tileInfo = new TileInfo({
         dpi: 90.71428571427429,
         rows: 256,
@@ -154,7 +173,7 @@ define('modules/Map', [
           switch (this.basemap[i].baseLayers[j].type) {
             case "WebTileLayer":
               var url = this.basemap[i].baseLayers[j].url.indexOf("tianditu") > -1 ?
-                this.basemap[i].baseLayers[j].url + "&tk=" + window.Config.tiandituKey :
+                this.basemap[i].baseLayers[j].url + "&tk=" + window.Plat.tiandituKey :
                 this.basemap[i].baseLayers[j].url;
               tempLayer = new WebTileLayer(url, {
                 tileInfo: tileInfo,
@@ -190,7 +209,7 @@ define('modules/Map', [
       });
 
       this.mapView = new MapView({
-        container: this.options.container,
+        container: this.domId,
         map: map,
         spatialReference: {
           wkid: 4490

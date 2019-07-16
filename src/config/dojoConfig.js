@@ -1,5 +1,6 @@
 /**
  * dojo配置文件
+ * require模块路径
  */
 var dojoConfig = {
 	parseOnLoad: true,
@@ -8,17 +9,17 @@ var dojoConfig = {
 		'css': '/jq-map/libs/require-css/css',
 	},
 	packages: [{
-		name: "app",
-		location: "/jq-map/app"
+		name: "src",
+		location: "/jq-map/src"
 	}, {
-		name: "modules",
-		location: "/jq-map/app/modules"
+		name: "pages",
+		location: "/jq-map/src/pages"
+	}, {
+		name: "components",
+		location: "/jq-map/src/components"
 	}, {
 		name: "utils",
-		location: "/jq-map/app/utils"
-	}, {
-		name: "system",
-		location: "/jq-map/app/system"
+		location: "/jq-map/src/utils"
 	}, {
 		name: "libs",
 		location: "/jq-map/libs"

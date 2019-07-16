@@ -1,7 +1,11 @@
-define('modules/basemapGallery/BasemapGallery', [
+/**
+ * 底图切换模块
+ * 参考自百度地图
+ */
+define('pages/BasemapGallery/index', [
   "template",
-  "text!modules/basemapGallery/BasemapGalleryTpl.art",
-  "css!modules/basemapGallery/BasemapGallery"
+  "text!pages/BasemapGallery/index.art",
+  "css!pages/BasemapGallery/index"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({
@@ -11,25 +15,25 @@ define('modules/basemapGallery/BasemapGallery', [
       width: 86,
       height: 60
     }
-    this.basemap = window.Config.basemap;
+    this.basemap = window.Plat.basemap;
     this.basemapLen = this.basemap.length;
-    this.init();
     this.map = window.Plat.mapView.map;
+    this._init();
   };
 
   Widget.prototype = {
-    init: function () {
-      this.generateHtml(this.basemap);
+    _init: function () {
+      this._render(this.basemap);
       this.bindStyle();
       this.bindEvent();
     },
-    generateHtml: function (basemapArr) {
-      const data = {
+    _render: function (basemapArr) {
+      var data = {
         items: basemapArr
       };
-      const render = template.compile(Tpl);
-      const html = render(data);
-      $("body").append(html);
+      var render = template.compile(Tpl);
+      var html = render(data);
+      $("#root").append(html);
     },
     bindStyle: function () {
       $(".basemapCard").first().addClass("active");
@@ -79,14 +83,15 @@ define('modules/basemapGallery/BasemapGallery', [
      * 3.遍历底图的basemap的id，如果被包含在showLayerIds中，visible改为true，不包含为false
      */
     changeBasemap: function (type) {
-      const showLayer = this.basemap.find(function (value) {
+      var that = this;
+      var showLayer = _.find(this.basemap, function (value) {
         return type === value.title;
       }).baseLayers;
-      const showLayerIds = showLayer.map(function (value) {
+      var showLayerIds = _.map(showLayer, function (value) {
         return value.id;
       });
-      this.map.basemap.baseLayers.forEach((value, index) => {
-        value.visible = showLayerIds.includes(value.id);
+      _.forEach(that.map.basemap.baseLayers.items, function (value, index) {
+        value.visible = _.includes(showLayerIds, value.id);
       });
     }
   }

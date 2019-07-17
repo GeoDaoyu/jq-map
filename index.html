@@ -6,16 +6,22 @@
 	<link rel="icon" type="image/png" href="favicon.ico">
 	<title>jq-map</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<link rel="stylesheet" href="libs/arcgis_js_api/library/4.10/esri/css/main.css">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link href="libs/bootstrap-3.3.7/css/bootstrap.min.css" rel="stylesheet">
+	<link href="libs/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet">
+	<link href="libs/arcgis_js_api/library/4.10/esri/css/main.css" rel="stylesheet">
+  <link href="libs/scrollbar/jquery.mCustomScrollbar.min.css" rel="stylesheet">
 </head>
 
 <body>
-	<script src="src/config/config.js"></script>
-	<script src="src/config/dojoConfig.js"></script>
 	<script src="libs/jquery-3.4.1.min.js"></script>
-	<script src="libs/lodash-4.17.11.min.js"></script>
-	<script src="libs/arcgis_js_api/library/4.10/init.js"></script>
+  <script src="libs/lodash-4.17.11.min.js"></script>
+  <script src="libs/echarts.min.js"></script>
+  <script src="libs/scrollbar/jquery.mCustomScrollbar.concat.min.js"></script>
+  <script src="src/config/config.js"></script>
+	<script src="src/config/dojoConfig.js"></script>
+	<!-- arcgis js api 放到jquery和lodash之后 -->
+  <script src="libs/arcgis_js_api/library/4.10/init.js"></script>
 
 	<div id="root"></div>
 	<script>

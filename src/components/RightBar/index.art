@@ -1,0 +1,4 @@
+<div id="RightBar" class="sideBar right opacity0">			
+  <span id="rightClickSpan" class="glyphicon glyphicon-option-vertical opration-handler" aria-hidden="true"></span>
+  <div class="bar-content" id="rightContent"></div>
+</div>

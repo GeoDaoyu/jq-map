@@ -5,10 +5,21 @@ var Plat = {};
 
 Plat.pages = [
   {
+    "code": "Header",
+    "uri": "pages/Header",
+    "name": "页眉"
+  },
+  {
+    "code": "Dashboard",
+    "uri": "pages/Dashboard",
+    "name": "仪表盘"
+  },
+  {
     "code": "BasemapGallery",
     "uri": "pages/BasemapGallery",
     "name": "底图切换"
-  }
+  },
+  
 ];
 
 Plat.tiandituKey = "01818ec5666329a82714298832c40278"; // 天地图密钥

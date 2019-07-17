@@ -1,0 +1,27 @@
+<nav class="navbar navbar-glass navbar-fixed-top">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="index.html">
+        <img alt="logo" src="images/logo.png">
+        <div class="navbar-title">
+          <span class="navbar-brand-text">取一个好听的名字</span>
+          <span class="navbar-brand-subtext">jQuery map</span>
+        </div>
+      </a>
+    </div>
+    <div class="navbar-collapse collapse">
+      <ul class="nav navbar-nav navbar-left">
+        <li class="date-line">
+          <div class="navbar-title">
+            <span class="navbar-brand-subtext" id="date">2016 08 08 星期一</span>
+            <span class="navbar-brand-text" id="clock">11: 48: 23</span>
+          </div>
+        </li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right" id="exit">
+        <li id="weather"></li>
+        <li id="TOC"></li>
+      </ul>				
+    </div>
+  </div>
+</nav>

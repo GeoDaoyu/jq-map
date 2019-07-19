@@ -2,9 +2,7 @@ define('pages/Dashboard/index', [
   'components/LeftBar/index',
   'components/RightBar/index',
   'components/BottomBar/index',
-  "css!pages/Dashboard/normalize",
-  "css!pages/Dashboard/component",
-  "css!pages/Dashboard/custom",
+  "css!pages/Dashboard/index",
 ], function (LeftBar, RightBar, BottomBar) {
   var Widget = function (options) {
     this.options = $.extend({},options);

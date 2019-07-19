@@ -12,7 +12,8 @@ define('components/LeftBar/index', [
     _init: function () {
       this._render();
       this._initLeftPart();
-      this._showLeftBar();
+			this.showBar();
+			this.bindEvent();
     },
     _render: function () {
       var render = template.compile(Tpl);
@@ -606,8 +607,19 @@ define('components/LeftBar/index', [
 
 
 			}, 10000)
-    },
-    _showLeftBar: function() {
+		},
+
+		_fill: function () {
+			// get请求 json数据，单独做，注意异步，肯定是要写回调的了
+			// new 组件，传数据给组件，事件绑定在各自的组件中做
+
+		},
+		_bindEvent: function () {
+			// 渲染完html后，就可以做事件绑定了，
+			// 什么展开，收起，就用函数写到外面。
+		},
+		
+    showBar: function() {
 			$('.sideBar.left').removeClass('opacity0').removeClass('fadeOutLeft').addClass('animated fadeInLeft');
 		},
   }

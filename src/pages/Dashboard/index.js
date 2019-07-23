@@ -12,8 +12,8 @@ define('pages/Dashboard/index', [
   Widget.prototype = {
     _init: function () {
       new LeftBar();
-      new RightBar();
-      new BottomBar();
+      // new RightBar();
+      // new BottomBar();
     },
   }
   return Widget;

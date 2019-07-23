@@ -1,6 +1,5 @@
 /**
  * echarts
- * 仪表盘
  */
 define('components/Chart/index', [], function () {
 	var Widget = function (options) {

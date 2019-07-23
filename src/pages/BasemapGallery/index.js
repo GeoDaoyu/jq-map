@@ -1,5 +1,5 @@
 /**
- * 底图切换模块
+ * 底图切换
  * 参考自百度地图
  */
 define('pages/BasemapGallery/index', [

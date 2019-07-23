@@ -1,3 +1,6 @@
+/**
+ * 系统入口
+ */
 define("src/index", [
   "pages/Map/index",
   "css!src/css/index",

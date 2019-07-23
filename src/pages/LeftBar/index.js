@@ -1,10 +1,10 @@
-define("components/LeftBar/index", [
+define("pages/LeftBar/index", [
 	"template",
-	"text!components/LeftBar/index.art",
-	"components/Gauge/index",
+	"text!pages/LeftBar/index.art",
+	"components/Chart/index",
 	"components/Title/index",
-	// "css!components/LeftBar/index"
-], function (template, Tpl, Gauge, Title) {
+	// "css!pages/LeftBar/index"
+], function (template, Tpl, Chart, Title) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);
 		this.dom = '#leftContent';
@@ -28,14 +28,14 @@ define("components/LeftBar/index", [
 
 		_setContent: function () {
 			new Title({
-				dom: '#L-0'
+				dom: '#L-0',
+				text: '我是左侧0',
+				subtext: 'i am L-0'
 			});
-			new Gauge({
+			new Chart({
 				dom: 'L-1',
 				height: '320px'
 			});
-			// new Gauge({dom: '#L-2'});
-			// new Gauge({dom: '#L-3'});
 		},
 
 		_bindEvent: function () {

@@ -1,6 +1,7 @@
-define('src/index', [
-  'pages/Map/index',
-  'css!src/css/index'
+define("src/index", [
+  "pages/Map/index",
+  "css!src/css/index",
+  "css!src/css/common"
 ], function (OneMap, lang) {
   var Widget = function (options) {
     this.options = $.extend({}, options);

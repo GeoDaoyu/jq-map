@@ -13,8 +13,12 @@ define('components/Title/index', [
       this._render();
     },
     _render: function () {
+      var data = {
+        text: this.options.text,
+        subtext: this.options.subtext
+      }
       var render = template.compile(Tpl);
-      var html = render();
+      var html = render(data);
       $(this.options.dom).append(html);
     },
   }

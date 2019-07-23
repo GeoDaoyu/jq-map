@@ -10,9 +10,19 @@ Plat.pages = [
     "name": "页眉"
   },
   {
-    "code": "Dashboard",
-    "uri": "pages/Dashboard",
-    "name": "仪表盘"
+    "code": "LeftBar",
+    "uri": "pages/LeftBar",
+    "name": "左侧面板"
+  },
+  {
+    "code": "RightBar",
+    "uri": "pages/RightBar",
+    "name": "右侧面板"
+  },
+  {
+    "code": "BottomBar",
+    "uri": "pages/BottomBar",
+    "name": "底部面板"
   },
   // {
   //   "code": "BasemapGallery",

@@ -1,4 +1,7 @@
 <div id="BottomBar" class="bottomBar opacity0">
   <span id="bottomClickSpan" class="glyphicon glyphicon-option-horizontal opration-handler" aria-hidden="true"></span>
-  <div class="bar-content-bottom" id="bottomContent"></div>
+  <div class="bar-content-bottom" id="bottomContent">
+    <div id="B-0"></div>
+    <div id="B-1"></div>
+  </div>
 </div>

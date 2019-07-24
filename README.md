@@ -1,8 +1,10 @@
 # jq-map
 
-jq-map是一个前端Web GIS应用开发模板。
+jq-map是一个前端Web GIS开发应用模板。
+遵循AMD规范，组件化思想。
 
 ## 目录结构
+
 目录结构如下:
 
 ```
@@ -34,3 +36,13 @@ jq-map
 
 部署以tomcat为例，下载文件到tomcat的webapps目录。启动tomcat。
 以` http://localhost:8080/jq-map/index.html ` 访问。
+
+## 后续计划
+
++ 增加loading页面
++ 拆分出基础的Chart组件到utils中，然后每种不同的echart图表都基于该组件
++ 补充代码注释
++ 清理控制台中Sources下的uuid文件夹
++ require模块不报错，尝试增加try catch解决
++ 减少index.html中的加载，尽量按需加载 (echarts、mCustomScrollbaramd按需加载)
++ Chart模块的dom，入参改为#id的形式,用$("#id")[0]去取值

@@ -1,7 +1,7 @@
 define('pages/BottomBar/index', [
   "template",
-	"text!pages/BottomBar/index.art",
-  // "css!pages/BottomBar/index"
+	"text!./index.art",
+  // "css!./index"
 ], function (template, Tpl) {
   var Widget = function (options) {
 		this.options = $.extend({},options);

@@ -53,13 +53,11 @@ Plat.basemap = [{
     id: "tdtImgLayer",
     type: "WebTileLayer",
     url: "http://t0.tianditu.com/DataServer?T=img_w&x={col}&y={row}&l={level}", // 天地图影像
-    maxScale: 577143.73644287116,
     initVisible: false
   }, {
     id: "tdtCvaLayer-img",
     type: "WebTileLayer",
     url: "http://t0.tianditu.com/DataServer?T=cia_w&x={col}&y={row}&l={level}", // 天地图影像注记
-    maxScale: 577143.73644287116,
     initVisible: false
   }]
 }, {
@@ -69,13 +67,11 @@ Plat.basemap = [{
     id: "tdtTerLayer",
     type: "WebTileLayer",
     url: "http://t0.tianditu.com/DataServer?T=ter_w&x={col}&y={row}&l={level}", // 天地图地形
-    maxScale: 577143.73644287116,
     initVisible: false
   }, {
     id: "tdtCvaLayer-terrain",
     type: "WebTileLayer",
     url: "http://t0.tianditu.com/DataServer?T=cta_w&x={col}&y={row}&l={level}", // 天地图地形注记
-    maxScale: 577143.73644287116,
     initVisible: false
   }]
 }];

@@ -46,12 +46,10 @@ define('pages/Map/index', [
             urlTemplate: this.basemap[i].baseLayers[j].url + "&tk=" + window.Plat.tiandituKey,
             subDomains: ['t0'],
             visible: this.basemap[i].baseLayers[j].initVisible,
-            maxScale: this.basemap[i].baseLayers[j].maxScale
           });
           baseLayers.push(tempLayer);
         }
       }
-      baseLayers.push(tempLayer);
       var map = new Map({
         basemap: {
           baseLayers

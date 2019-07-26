@@ -4,8 +4,8 @@
  */
 define('pages/BasemapGallery/index', [
   "template",
-  "text!pages/BasemapGallery/index.art",
-  "css!pages/BasemapGallery/index"
+  "text!./index.art",
+  "css!./index"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({

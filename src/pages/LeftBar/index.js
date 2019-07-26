@@ -1,9 +1,9 @@
 define("pages/LeftBar/index", [
 	"template",
-	"text!pages/LeftBar/index.art",
+	"text!./index.art",
 	"components/Chart/index",
 	"components/Title/index",
-	// "css!pages/LeftBar/index"
+	// "css!./index"
 ], function (template, Tpl, Chart, Title) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);

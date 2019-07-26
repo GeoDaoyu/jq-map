@@ -38,12 +38,12 @@ Plat.basemap = [{
   baseLayers: [{
     id: "tdtVecLayer", // baseLayer的id，不可重复
     type: "WebTileLayer", // baseLayer的类型，支持的类型有WebTileLayer, TileLayer, VectorTileLayer
-    url: "http://t0.tianditu.com/DataServer?T=vec_c&x={col}&y={row}&l={level}", // baseLayer的url 天地图矢量
+    url: "http://t0.tianditu.com/DataServer?T=vec_w&x={col}&y={row}&l={level}", // baseLayer的url 天地图矢量
     initVisible: true // 初始化底图时的可见性，bool值
   }, {
     id: "tdtCvaLayer-vec",
     type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=cva_c&x={col}&y={row}&l={level}", // 天地图矢量注记
+    url: "http://t0.tianditu.com/DataServer?T=cva_w&x={col}&y={row}&l={level}", // 天地图矢量注记
     initVisible: true
   }]
 }, {
@@ -52,13 +52,13 @@ Plat.basemap = [{
   baseLayers: [{
     id: "tdtImgLayer",
     type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=img_c&x={col}&y={row}&l={level}", // 天地图影像
+    url: "http://t0.tianditu.com/DataServer?T=img_w&x={col}&y={row}&l={level}", // 天地图影像
     maxScale: 577143.73644287116,
     initVisible: false
   }, {
     id: "tdtCvaLayer-img",
     type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=cia_c&x={col}&y={row}&l={level}", // 天地图影像注记
+    url: "http://t0.tianditu.com/DataServer?T=cia_w&x={col}&y={row}&l={level}", // 天地图影像注记
     maxScale: 577143.73644287116,
     initVisible: false
   }]
@@ -68,13 +68,13 @@ Plat.basemap = [{
   baseLayers: [{
     id: "tdtTerLayer",
     type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=ter_c&x={col}&y={row}&l={level}", // 天地图地形
+    url: "http://t0.tianditu.com/DataServer?T=ter_w&x={col}&y={row}&l={level}", // 天地图地形
     maxScale: 577143.73644287116,
     initVisible: false
   }, {
     id: "tdtCvaLayer-terrain",
     type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=cta_c&x={col}&y={row}&l={level}", // 天地图地形注记
+    url: "http://t0.tianditu.com/DataServer?T=cta_w&x={col}&y={row}&l={level}", // 天地图地形注记
     maxScale: 577143.73644287116,
     initVisible: false
   }]

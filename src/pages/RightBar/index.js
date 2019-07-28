@@ -31,7 +31,7 @@ define('pages/RightBar/index', [
 				subtext: 'i am R-0'
 			});
 			new Chart({
-				dom: 'R-1',
+				dom: '#R-1',
 				height: '320px'
 			});
 			new Title({

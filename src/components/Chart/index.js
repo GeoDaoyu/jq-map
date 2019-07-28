@@ -13,8 +13,8 @@ define('components/Chart/index', [], function () {
 		},
 		_render: function () {
 			var option = this._setOption();
-			$("#" + this.options.dom).css("height", this.options.height);
-			var myChart = echarts.init(document.getElementById(this.options.dom));
+			$(this.options.dom).css("height", this.options.height);
+			var myChart = echarts.init($(this.options.dom).get(0));
 			myChart.setOption(option);
 		},
 		_setOption: function () {

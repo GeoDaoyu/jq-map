@@ -33,7 +33,7 @@ define("pages/LeftBar/index", [
 				subtext: 'i am L-0'
 			});
 			new Chart({
-				dom: 'L-1',
+				dom: '#L-1',
 				height: '320px'
 			});
 		},

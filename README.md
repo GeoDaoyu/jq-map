@@ -50,4 +50,3 @@ jq-map
 + 清理控制台中Sources下的uuid文件夹
 + require模块不报错，尝试增加try catch解决
 + 减少index.html中的加载，尽量按需加载 (echarts、mCustomScrollbaramd按需加载)
-+ Chart模块的dom，入参改为#id的形式,用$("#id")[0]去取值

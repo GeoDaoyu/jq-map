@@ -46,8 +46,6 @@ jq-map
 
 ## 后续计划
 
-+ 增加loading页面
-+ 补充代码注释
 + 清理控制台中Sources下的uuid文件夹
 + require模块不报错，尝试增加try catch解决
 + 减少index.html中的加载，尽量按需加载 (echarts、mCustomScrollbaramd按需加载)

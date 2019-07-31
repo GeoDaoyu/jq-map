@@ -16,6 +16,11 @@ define("src/index", [
       window.Plat.mapView = new OneMap().mapView;
       window.Plat.mapView.when(function () {
         that._initPages();
+        setTimeout(function () {
+          $("#loading-page").fadeOut("slow", function () {
+            $(this).remove();
+          });
+        }, 3000);
       });
     },
     _initPages: function () {

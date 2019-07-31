@@ -29,12 +29,14 @@ jq-map
     │   └── ...
     ├── config               # 配置文件
     ├── css                  # 全局样式文件
-    └── pages                # 页面容器
-        ├── Map              # 地图视图
-        │   ├── index.art    # html模板
-        │   ├── index.css    # 局部样式文件
-        │   └── index.js     # 局部入口文件
-        └── ...
+    ├── pages                # 页面容器
+    │   ├── Map              # 地图视图
+    │   │   ├── index.art    # html模板
+    │   │   ├── index.css    # 局部样式文件
+    │   │   └── index.js     # 局部入口文件
+    │   └── ...
+    └── utils                # 公共工具
+        └── Chart.js         # 图表基类
 ```
 
 ## 部署启动
@@ -45,7 +47,6 @@ jq-map
 ## 后续计划
 
 + 增加loading页面
-+ 拆分出基础的Chart组件到utils中，然后每种不同的echart图表都基于该组件
 + 补充代码注释
 + 清理控制台中Sources下的uuid文件夹
 + require模块不报错，尝试增加try catch解决

@@ -1,10 +1,10 @@
 define("pages/LeftBar/index", [
 	"template",
 	"text!./index.art",
-	"components/Chart/index",
+	"components/Pie",
 	"components/Title/index",
 	// "css!./index"
-], function (template, Tpl, Chart, Title) {
+], function (template, Tpl, Pie, Title) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);
 		this.dom = '#leftContent';
@@ -32,7 +32,7 @@ define("pages/LeftBar/index", [
 				text: '我是左侧0',
 				subtext: 'i am L-0'
 			});
-			new Chart({
+			new Pie({
 				dom: '#L-1',
 				height: '320px'
 			});

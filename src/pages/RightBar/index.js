@@ -1,10 +1,10 @@
 define('pages/RightBar/index', [
 	"template",
 	"text!./index.art",
-	"components/Chart/index",
+	"components/Radar",
 	"components/Title/index",
 	// "css!./index"
-], function (template, Tpl, Chart, Title) {
+], function (template, Tpl, Radar, Title) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);
 		this.dom = '#rightContent';
@@ -30,7 +30,7 @@ define('pages/RightBar/index', [
 				text: '我是右侧0',
 				subtext: 'i am R-0'
 			});
-			new Chart({
+			new Radar({
 				dom: '#R-1',
 				height: '320px'
 			});

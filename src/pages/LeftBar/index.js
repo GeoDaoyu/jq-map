@@ -3,8 +3,9 @@ define("pages/LeftBar/index", [
 	"text!./index.art",
 	"components/Pie",
 	"components/Title/index",
+	"components/Table/index",
 	// "css!./index"
-], function (template, Tpl, Pie, Title) {
+], function (template, Tpl, Pie, Title, Table) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);
 		this.dom = '#leftContent';
@@ -36,6 +37,21 @@ define("pages/LeftBar/index", [
 				dom: '#L-1',
 				height: '320px'
 			});
+			new Table({
+				dom: "#L-2",
+        thead: ["分类", "评价个数", "达标个数"],
+        data: [
+          ["保护区", "137", "113"],
+          ["保留区", "346", "318"],
+          ["缓冲区", "87", "79"],
+          ["饮用水源区", "211", "190"],
+          ["工业用水区", "194", "182"],
+          ["农业用水区", "24", "21"],
+          ["渔业用水区", "10", "9"],
+          ["景观娱乐用水区", "44", "35"],
+          ["过渡区", "78", "68"],
+        ]
+      });
 		},
 
 		_bindEvent: function () {

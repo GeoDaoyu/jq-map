@@ -46,6 +46,5 @@ jq-map
 
 ## 后续计划
 
-+ 清理控制台中Sources下的uuid文件夹
-+ require模块不报错，尝试增加try catch解决
 + 减少index.html中的加载，尽量按需加载 (echarts、mCustomScrollbaramd按需加载)
++ 抽离common.css中的样式到各个组件中

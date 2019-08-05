@@ -1,0 +1,3 @@
+arcgis-js-api.git
+origin/4.12-release
+6967625338b69c1b3ecbd6d5b782140f51f0932e

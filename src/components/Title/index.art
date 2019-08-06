@@ -1,11 +1,11 @@
-<div class="graph-title" id="graph-title-traffic">
+<div class="graph-title">
 	<div style="width: 70%;  float: left;">
 		<p class="graph-brand-text" style="font-size:16px;margin-bottom:3px">{{text}}</p>
 		<span class="graph-brand-subtext" style="font-size:12px;color:#999">{{subtext}}</span>
 	</div>
 	<div style="width:30%;float:left;margin-top: 15px;">
-		<a href="javascript:void(0)" id="LinktoTraffic">
-			<img src="src/assets/images/icon/configure05.png" id="linktraffic" style="float: right;">
+		<a href="javascript:void(0)">
+			<img src="src/assets/images/icon/configure05.png" style="float: right;">
 		</a>
 	</div>
 </div>

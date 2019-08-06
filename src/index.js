@@ -2,7 +2,7 @@
  * 系统入口
  */
 define("src/index", [
-  "pages/Map/index",
+  "pages/Map/Map",
   "css!src/css/index",
   "css!src/css/common"
 ], function (OneMap, lang) {
@@ -26,7 +26,7 @@ define("src/index", [
     _initPages: function () {
       var pages = window.Plat.pages;
       $.each(pages, function (i, item) {
-        require([item.uri + '/index'], function (Widget) {
+        require([item.uri], function (Widget) {
           new Widget();
         });
       });

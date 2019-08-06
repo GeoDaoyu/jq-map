@@ -6,27 +6,27 @@ var Plat = {};
 Plat.pages = [
   {
     "code": "Header",
-    "uri": "pages/Header",
+    "uri": "pages/Header/Header",
     "name": "页眉"
   },
   {
     "code": "LeftBar",
-    "uri": "pages/LeftBar",
+    "uri": "pages/LeftBar/LeftBar",
     "name": "左侧面板"
   },
   {
     "code": "RightBar",
-    "uri": "pages/RightBar",
+    "uri": "pages/RightBar/RightBar",
     "name": "右侧面板"
   },
   {
     "code": "BottomBar",
-    "uri": "pages/BottomBar",
+    "uri": "pages/BottomBar/BottomBar",
     "name": "底部面板"
   },
   // {
   //   "code": "BasemapGallery",
-  //   "uri": "pages/BasemapGallery",
+  //   "uri": "pages/BasemapGallery/index",
   //   "name": "底图切换"
   // },
 ];

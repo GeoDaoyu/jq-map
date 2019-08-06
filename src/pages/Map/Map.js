@@ -1,4 +1,4 @@
-define('pages/Map/index', [
+define('pages/Map/Map', [
   "esri/layers/TileLayer",
   "esri/layers/VectorTileLayer",
   "esri/Map",
@@ -8,8 +8,8 @@ define('pages/Map/index', [
   "esri/layers/support/TileInfo",
   "esri/geometry/Point",
   "template",
-  "text!pages/Map/index.art",
-  "css!pages/Map/index"
+  "text!pages/Map/Map.art",
+  "css!pages/Map/Map"
 ], function (TileLayer, VectorTileLayer, Map, 
   WebTileLayer, MapView, SpatialReference, 
   TileInfo, Point, template, 

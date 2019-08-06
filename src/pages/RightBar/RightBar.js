@@ -1,9 +1,9 @@
-define('pages/RightBar/index', [
+define('pages/RightBar/RightBar', [
 	"template",
-	"text!./index.art",
+	"text!./RightBar.art",
 	"components/Radar",
-	"components/Title/index",
-	// "css!./index"
+	"components/Title/Title",
+	// "css!./RightBar"
 ], function (template, Tpl, Radar, Title) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);

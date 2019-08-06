@@ -1,10 +1,10 @@
-define("pages/LeftBar/index", [
+define("pages/LeftBar/LeftBar", [
 	"template",
-	"text!./index.art",
+	"text!./LeftBar.art",
 	"components/Pie",
-	"components/Title/index",
-	"components/Table/index",
-	// "css!./index"
+	"components/Title/Title",
+	"components/Table/Table",
+	// "css!./LeftBar"
 ], function (template, Tpl, Pie, Title, Table) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);

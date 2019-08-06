@@ -1,7 +1,7 @@
-define('components/Title/index', [
+define('components/Title/Title', [
   "template",
-  "text!./index.art",
-  "css!./index"
+  "text!./Title.art",
+  "css!./Title"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({},options);

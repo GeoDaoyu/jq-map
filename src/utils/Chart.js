@@ -1,5 +1,10 @@
 /**
  * echarts
+ * @description 图表基类
+ * @param {Object} options 参数对象
+ * @param {String} options.dom 图表的dom节点
+ * @param {Object} options.option 图表的配置
+ * @param {String} options.height 图表的高度
  */
 define('utils/Chart', [], function () {
 	var Widget = function (options) {

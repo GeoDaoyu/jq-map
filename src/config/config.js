@@ -24,11 +24,6 @@ Plat.pages = [
     "uri": "pages/BottomBar/BottomBar",
     "name": "底部面板"
   },
-  // {
-  //   "code": "BasemapGallery",
-  //   "uri": "pages/BasemapGallery/index",
-  //   "name": "底图切换"
-  // },
 ];
 
 Plat.tiandituKey = "01818ec5666329a82714298832c40278"; // 天地图密钥
@@ -45,33 +40,5 @@ Plat.basemap = [{
     type: "WebTileLayer",
     url: "http://t0.tianditu.com/DataServer?T=cva_w&x={col}&y={row}&l={level}", // 天地图矢量注记
     initVisible: true
-  }]
-}, {
-  title: "影像",
-  imageUrl: "basemap-img.png",
-  baseLayers: [{
-    id: "tdtImgLayer",
-    type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=img_w&x={col}&y={row}&l={level}", // 天地图影像
-    initVisible: false
-  }, {
-    id: "tdtCvaLayer-img",
-    type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=cia_w&x={col}&y={row}&l={level}", // 天地图影像注记
-    initVisible: false
-  }]
-}, {
-  title: "地形",
-  imageUrl: "basemap-ter.png",
-  baseLayers: [{
-    id: "tdtTerLayer",
-    type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=ter_w&x={col}&y={row}&l={level}", // 天地图地形
-    initVisible: false
-  }, {
-    id: "tdtCvaLayer-terrain",
-    type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=cta_w&x={col}&y={row}&l={level}", // 天地图地形注记
-    initVisible: false
   }]
 }];

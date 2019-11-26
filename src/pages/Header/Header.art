@@ -13,8 +13,8 @@
       <ul class="nav navbar-nav navbar-left">
         <li class="date-line">
           <div class="navbar-title">
-            <span class="navbar-brand-subtext" id="date">2019 11 25 星期一</span>
-            <span class="navbar-brand-text" id="clock">16: 42: 13</span>
+            <span class="navbar-brand-subtext" id="date">2020 01 01 星期三</span>
+            <span class="navbar-brand-text" id="clock">00: 00: 00</span>
           </div>
         </li>
       </ul>

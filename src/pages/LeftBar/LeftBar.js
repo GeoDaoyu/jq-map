@@ -1,13 +1,12 @@
 define("pages/LeftBar/LeftBar", [
   "template",
   "text!./LeftBar.art",
-  "components/Pie",
   "components/Title/Title",
   "components/Table/Table",
   "components/Box/Box",
   "components/Chart/Pie/Rose",
   // "css!./LeftBar"
-], function(template, Tpl, Pie, Title, Table, Box, Rose) {
+], function(template, Tpl, Title, Table, Box, Rose) {
   var Widget = function(options) {
     this.options = $.extend({}, options);
     this.dom = "#leftContent";

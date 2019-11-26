@@ -1,10 +1,10 @@
 define('pages/RightBar/RightBar', [
 	"template",
 	"text!./RightBar.art",
-	"components/Radar",
+	"components/Chart/Pie/PieWithLegend",
 	"components/Title/Title",
 	// "css!./RightBar"
-], function (template, Tpl, Radar, Title) {
+], function (template, Tpl, PieWithLegend, Title) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);
 		this.dom = '#rightContent';
@@ -30,10 +30,10 @@ define('pages/RightBar/RightBar', [
 				text: '我是右侧0',
 				subtext: 'i am R-0'
 			});
-			// new Radar({
-			// 	dom: '#R-1',
-			// 	height: '320px'
-			// });
+			new PieWithLegend({
+				dom: '#R-1',
+				height: '280px'
+			});
 			new Title({
 				dom: '#R-2',
 				text: '我是右侧1',

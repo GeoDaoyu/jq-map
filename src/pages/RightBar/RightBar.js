@@ -3,8 +3,10 @@ define('pages/RightBar/RightBar', [
 	"text!./RightBar.art",
 	"components/Chart/Pie/PieWithLegend",
 	"components/Title/Title",
+	"components/Chart/Bar/Bar",
+	"components/Chart/Line/Line",
 	// "css!./RightBar"
-], function (template, Tpl, PieWithLegend, Title) {
+], function (template, Tpl, PieWithLegend, Title, Bar, Line) {
 	var Widget = function (options) {
 		this.options = $.extend({}, options);
 		this.dom = '#rightContent';
@@ -27,8 +29,8 @@ define('pages/RightBar/RightBar', [
 		_setContent: function () {
 			new Title({
 				dom: '#R-0',
-				text: '我是右侧0',
-				subtext: 'i am R-0'
+				text: '贫困县分布',
+				subtext: '黄河流域附近'
 			});
 			new PieWithLegend({
 				dom: '#R-1',
@@ -36,8 +38,21 @@ define('pages/RightBar/RightBar', [
 			});
 			new Title({
 				dom: '#R-2',
-				text: '我是右侧1',
-				subtext: 'i am R-1'
+				text: '黄河流域行政区域',
+				subtext: '行政分区面积'
+			});
+			new Bar({
+				dom: '#R-3',
+				height: '280px'
+			});
+			new Title({
+				dom: '#R-4',
+				text: '黄河流域经济分析',
+				subtext: 'GDP生产'
+			});
+			new Line({
+				dom: '#R-5',
+				height: '200px'
 			});
 		},
 		_bindEvent: function () {

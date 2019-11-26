@@ -19,11 +19,11 @@ Plat.pages = [
     "uri": "pages/RightBar/RightBar",
     "name": "右侧面板"
   },
-  {
-    "code": "BottomBar",
-    "uri": "pages/BottomBar/BottomBar",
-    "name": "底部面板"
-  },
+  // {
+  //   "code": "BottomBar",
+  //   "uri": "pages/BottomBar/BottomBar",
+  //   "name": "底部面板"
+  // },
 ];
 
 Plat.tiandituKey = "01818ec5666329a82714298832c40278"; // 天地图密钥

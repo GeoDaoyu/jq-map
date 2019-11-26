@@ -30,10 +30,10 @@ define('pages/RightBar/RightBar', [
 				text: '我是右侧0',
 				subtext: 'i am R-0'
 			});
-			new Radar({
-				dom: '#R-1',
-				height: '320px'
-			});
+			// new Radar({
+			// 	dom: '#R-1',
+			// 	height: '320px'
+			// });
 			new Title({
 				dom: '#R-2',
 				text: '我是右侧1',

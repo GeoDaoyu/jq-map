@@ -1,0 +1,15 @@
+<div class="row">
+	{{each boxes}}
+	<div class="col-md-6">
+		<div class="box-item">
+			<p>{{$value.title}}</p>
+			<span>{{$value.num}}</span>
+			<span>{{@$value.unit}}</span>
+			<div class="angle-border left-top-border"></div>
+			<div class="angle-border right-top-border"></div>
+			<div class="angle-border left-bottom-border"></div>
+			<div class="angle-border right-bottom-border"></div>
+		</div>
+	</div>
+	{{/each}}
+</div>

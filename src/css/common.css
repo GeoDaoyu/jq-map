@@ -18,8 +18,7 @@
   position: absolute;
   top: 82px;
   bottom: 0px;
-  max-width: 320px;
-  width: 18%;
+  width: 320px;
   background-color: rgba(1, 6, 17, 0.8);
   -webkit-transition: all 1000ms ease-in-out;
   -moz-transition: all 1000ms ease-in-out;

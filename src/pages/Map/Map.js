@@ -2,14 +2,25 @@ define("pages/Map/Map", [
   "esri/Map",
   "esri/layers/WebTileLayer",
   "esri/views/MapView",
+  "esri/layers/GeoJSONLayer",
+  "esri/PopupTemplate",
   "template",
   "text!pages/Map/Map.art",
   "css!pages/Map/Map"
-], function(Map, WebTileLayer, MapView, template, Tpl) {
+], function(
+  Map,
+  WebTileLayer,
+  MapView,
+  GeoJSONLayer,
+  PopupTemplate,
+  template,
+  Tpl
+) {
   var Widget = function(options) {
     this.options = $.extend({}, options);
     this.domId = "map";
     this.basemap = window.Plat.basemap;
+    this.geojson = window.Plat.geojson;
     this._init();
   };
 
@@ -37,6 +48,8 @@ define("pages/Map/Map", [
           baseLayers
         }
       });
+      var geojsonLayers = this._initGeoJSONLayers();
+      map.addMany(geojsonLayers);
 
       this.mapView = new MapView({
         container: this.domId,
@@ -62,6 +75,25 @@ define("pages/Map/Map", [
           });
           layers.push(tempLayer);
         });
+      });
+      return layers;
+    },
+    /**
+     * 初始化 底图
+     */
+    _initGeoJSONLayers: function() {
+      const layers = [];
+      this.geojson.forEach((v, i) => {
+        let popupTemplate = new PopupTemplate({
+          title: v.popupTemplate.title,
+          content: v.popupTemplate.content
+        });
+        let tempLayer = new GeoJSONLayer({
+          id: v.id,
+          url: `./servers/${v.source}`,
+          popupTemplate
+        });
+        layers.push(tempLayer);
       });
       return layers;
     }

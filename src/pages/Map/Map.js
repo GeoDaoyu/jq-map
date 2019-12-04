@@ -55,7 +55,10 @@ define("pages/Map/Map", [
         container: this.domId,
         map: map,
         zoom: 7,
-        center: [104.7, 30.67]
+        center: [104.7, 30.67],
+        popup: {
+          defaultPopupTemplateEnabled: true,
+        }
       });
       this.mapView.ui.remove("attribution");
       this.mapView.ui.remove("zoom");
@@ -91,7 +94,6 @@ define("pages/Map/Map", [
         let tempLayer = new GeoJSONLayer({
           id: v.id,
           url: `./servers/${v.source}`,
-          popupTemplate
         });
         layers.push(tempLayer);
       });

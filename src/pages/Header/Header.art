@@ -2,7 +2,7 @@
   <div class="container-fluid">
     <div class="navbar-header">
       <a class="navbar-brand" href="index.html">
-        <img alt="logo" src="src/assets/images/logo.png">
+        <img alt="logo" src="src/pages/Header/assets/logo.png">
         <div class="navbar-title">
           <span class="navbar-brand-text">黄河水质一张图</span>
           <span class="navbar-brand-subtext">jQuery map</span>

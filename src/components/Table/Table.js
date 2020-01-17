@@ -1,7 +1,7 @@
 define('components/Table/Table', [
   "template",
   "text!./Table.art",
-  // "css!./Table"
+  "css!./Table"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({},options);

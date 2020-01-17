@@ -4,7 +4,7 @@
 define("src/index", [
   "pages/Map/Map",
   "css!src/css/index",
-  "css!src/css/common"
+  // "css!src/css/common"
 ], function (OneMap, lang) {
   var Widget = function (options) {
     this.options = $.extend({}, options);
@@ -20,7 +20,7 @@ define("src/index", [
           $("#loading-page").fadeOut("slow", function () {
             $(this).remove();
           });
-        }, 3000);
+        }, 1000);
       });
     },
     _initPages: function () {

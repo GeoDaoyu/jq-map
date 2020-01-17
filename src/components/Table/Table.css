@@ -1,0 +1,67 @@
+.table-striped-custom>tbody>tr>th {
+  background-color: rgba(130, 224, 255, 0.6);
+  border-right: 1.5px solid black;
+  border-top: hidden;
+  border-bottom: hidden;
+  font-family: "Hiragino Sans GB", "Microsoft Yahei", "微软雅黑", "Pinghei", sans-serif;
+}
+
+.table-striped-custom td {
+  border-top: hidden;
+  border-bottom: hidden;
+  font-family: "Hiragino Sans GB", "Microsoft Yahei", "微软雅黑", "Pinghei", sans-serif;
+}
+
+
+
+.table-striped-custom>tbody>tr:hover {
+  background: rgba(86, 143, 164, 0.6);
+}
+
+.table-striped-custom>tbody>tr:nth-of-type(even) {
+  background-color: rgba(176, 184, 204, 0.2);
+  border: 1px solid black;
+}
+
+.table-striped-custom>thead>tr>th {
+  background-color: rgba(130, 224, 255, 0.6);
+  border-right: 1.5px solid black;
+  border-top: hidden;
+  border-bottom: hidden;
+  font-family: "Hiragino Sans GB", "Microsoft Yahei", "微软雅黑", "Pinghei", sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.table-striped-custom>tbody>tr>td {
+  border-top: hidden;
+  font-family: "Hiragino Sans GB", "Microsoft Yahei", "微软雅黑", "Pinghei", sans-serif;
+  font-size: 13px;
+  text-align: center;
+}
+
+.table-striped-custom>tbody>tr:hover {
+  background: rgba(251, 196, 49, 0.5);
+}
+
+.row-table {
+  margin-top: 15px;
+  padding-left: 15px;
+  padding-right: 25px;
+}
+
+/* ScrollBar */
+.mCSB_draggerRail {
+  margin-left: 11px !important;
+}
+
+.mCSB_dragger_bar {
+  margin-left: 11px !important;
+}
+
+.mCSB_outside+.mCSB_scrollTools {
+  right: 0; 
+}
+.mCSB_inside>.mCSB_container {
+  margin-right: 0px
+}

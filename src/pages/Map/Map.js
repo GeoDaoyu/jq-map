@@ -4,6 +4,7 @@ define("pages/Map/Map", [
   "esri/views/MapView",
   "esri/layers/GeoJSONLayer",
   "esri/PopupTemplate",
+  "utils/BubbleLayer",
   "template",
   "text!pages/Map/Map.art",
   "css!pages/Map/Map"
@@ -13,6 +14,7 @@ define("pages/Map/Map", [
   MapView,
   GeoJSONLayer,
   PopupTemplate,
+  BubbleLayer,
   template,
   Tpl
 ) {
@@ -51,6 +53,9 @@ define("pages/Map/Map", [
       var geojsonLayers = this._initGeoJSONLayers();
       map.addMany(geojsonLayers);
 
+      var bubbleLayer = this._initBubbleLayer();
+      map.add(bubbleLayer);
+
       this.mapView = new MapView({
         container: this.domId,
         map: map,
@@ -82,7 +87,7 @@ define("pages/Map/Map", [
       return layers;
     },
     /**
-     * 初始化 底图
+     * 初始化 GeoJSON图层
      */
     _initGeoJSONLayers: function() {
       const layers = [];
@@ -98,7 +103,17 @@ define("pages/Map/Map", [
         layers.push(tempLayer);
       });
       return layers;
+    },
+    /**
+     * 初始化 自定义涟漪图层
+     */
+    _initBubbleLayer: function() {
+      let layer = new BubbleLayer({
+        id: 'bubble'
+      });
+      return layer;
     }
+
   };
   return Widget;
 });

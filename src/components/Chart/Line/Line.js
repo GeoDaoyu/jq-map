@@ -8,18 +8,32 @@ define("components/Chart/Line/Line", ["utils/Chart"], function(Chart) {
   };
 
   Widget.prototype = {
-    _init: function() {
-      this._render();
+    _init: async function() {
+      let response = await this._fetchData();
+      let { results } = response;
+      this._render(results);
     },
-    _render: function() {
-      var option = this._setOption();
+    _fetchData: function() {
+      const url = "http://water.knotflat.top/air_data/";
+      const data = {
+        page: 1,
+        page_size: 5
+      };
+      return $.ajax({
+        url,
+        data
+      });
+    },
+    _render: function(data) {
+      var option = this._setOption(data);
       new Chart({
         dom: this.options.dom,
         height: this.options.height,
         option: option
       });
     },
-    _setOption: function() {
+    _setOption: function(data) {
+      console.log(data);
       var option = {
         grid: {
           //整个坐标图

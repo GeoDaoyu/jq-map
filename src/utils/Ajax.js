@@ -1,7 +1,7 @@
 /**
- * Ajax 工具类
+ * ajax 工具类
  */
-define("utils/Ajax", [], function() {
+define("utils/ajax", [], function() {
   return {
     fetchData: function(url, data) {
       return $.ajax({

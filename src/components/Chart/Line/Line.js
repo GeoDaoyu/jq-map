@@ -1,7 +1,7 @@
 /**
  * line
  */
-define("components/Chart/Line/Line", ["utils/Chart"], function(Chart) {
+define("components/Chart/Line/Line", ["utils/Chart", "utils/Ajax"], function(Chart, Ajax) {
   var Widget = function(options) {
     this.options = $.extend({}, options);
     this._init();
@@ -9,20 +9,17 @@ define("components/Chart/Line/Line", ["utils/Chart"], function(Chart) {
 
   Widget.prototype = {
     _init: async function() {
-      let response = await this._fetchData();
-      let { results } = response;
-      this._render(results);
-    },
-    _fetchData: function() {
       const url = "http://water.knotflat.top/air_data/";
       const data = {
         page: 1,
         page_size: 5
       };
-      return $.ajax({
+      let response = await Ajax.fetchData(
         url,
         data
-      });
+      );
+      let { results } = response;
+      this._render(results);
     },
     _render: function(data) {
       var option = this._setOption(data);

@@ -1,0 +1,11 @@
+<div id="leftBar" class="sideBar left opacity0">
+  <div class="bar-content" id="leftContent">
+    <div id="L-0"></div>
+    <div id="L-1"></div>
+    <div id="L-2"></div>
+    <div id="L-3"></div>
+    <div id="L-4"></div>
+    <div id="L-5"></div>
+  </div>
+  <span id="leftClickSpan" class="glyphicon glyphicon-option-vertical opration-handler" aria-hidden="true"></span>
+</div>

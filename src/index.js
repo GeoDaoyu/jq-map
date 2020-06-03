@@ -3,9 +3,8 @@
  */
 define("src/index", [
   "pages/Map/Map",
-  "css!src/css/index",
-  // "css!src/css/common"
-], function (OneMap, lang) {
+  "css!src/css/index"
+], function (OneMap) {
   var Widget = function (options) {
     this.options = $.extend({}, options);
     this._init();

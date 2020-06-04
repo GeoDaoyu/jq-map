@@ -1,9 +1,9 @@
-define("pages/LeftBar/LeftBar", [
+define([
   "template",
-  "text!./LeftBar.art",
-  "components/Title/Title",
-  "components/Table/Table",
-  "components/Box/Box",
+  "text!./index.art",
+  "components/Title/index",
+  "components/Table/index",
+  "components/Box/index",
   "components/Chart/Pie/Rose",
   // "css!./LeftBar"
 ], function(template, Tpl, Title, Table, Box, Rose) {

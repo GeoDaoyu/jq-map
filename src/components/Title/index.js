@@ -1,7 +1,7 @@
-define('components/Box/Box', [
+define([
   "template",
-  "text!./Box.art",
-  "css!./Box"
+  "text!./index.art",
+  "css!./index"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({},options);
@@ -14,8 +14,9 @@ define('components/Box/Box', [
     },
     _render: function () {
       var data = {
-        boxes: this.options.box
-      };
+        text: this.options.text,
+        subtext: this.options.subtext
+      }
       var render = template.compile(Tpl);
       var html = render(data);
       $(this.options.dom).append(html);

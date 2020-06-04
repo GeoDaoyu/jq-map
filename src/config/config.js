@@ -6,17 +6,17 @@ var Plat = {};
 Plat.pages = [
   {
     "code": "Header",
-    "uri": "pages/Header/Header",
+    "uri": "pages/Header",
     "name": "页眉"
   },
   {
     "code": "LeftBar",
-    "uri": "pages/LeftBar/LeftBar",
+    "uri": "pages/LeftBar",
     "name": "左侧面板"
   },
   {
     "code": "RightBar",
-    "uri": "pages/RightBar/RightBar",
+    "uri": "pages/RightBar",
     "name": "右侧面板"
   },
   // {

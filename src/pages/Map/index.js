@@ -1,4 +1,4 @@
-define("pages/Map/Map", [
+define([
   "esri/Map",
   "esri/layers/TileLayer",
   "esri/views/MapView",
@@ -6,8 +6,8 @@ define("pages/Map/Map", [
   "esri/PopupTemplate",
   "utils/BubbleLayer",
   "template",
-  "text!pages/Map/Map.art",
-  "css!pages/Map/Map"
+  "text!pages/Map/index.art",
+  "css!pages/Map/index"
 ], function(
   Map,
   TileLayer,

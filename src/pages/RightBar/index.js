@@ -1,8 +1,8 @@
-define('pages/RightBar/RightBar', [
+define([
 	"template",
-	"text!./RightBar.art",
+	"text!./index.art",
 	"components/Chart/Pie/PieWithLegend",
-	"components/Title/Title",
+	"components/Title/index",
 	"components/Chart/Bar/Bar",
 	"components/Chart/Line/Line",
 	// "css!./RightBar"

@@ -1,7 +1,7 @@
-define('components/Title/Title', [
+define([
   "template",
-  "text!./Title.art",
-  "css!./Title"
+  "text!./index.art",
+  "css!./index"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({},options);
@@ -14,9 +14,8 @@ define('components/Title/Title', [
     },
     _render: function () {
       var data = {
-        text: this.options.text,
-        subtext: this.options.subtext
-      }
+        boxes: this.options.box
+      };
       var render = template.compile(Tpl);
       var html = render(data);
       $(this.options.dom).append(html);

@@ -10,6 +10,11 @@ Plat.pages = [
     "name": "页眉"
   },
   {
+    "code": "MenuTree",
+    "uri": "pages/MenuTree",
+    "name": "菜单树"
+  },
+  {
     "code": "LeftBar",
     "uri": "pages/LeftBar",
     "name": "左侧面板"

@@ -15,13 +15,13 @@ Plat.pages = [
     "name": "菜单树"
   },
   {
-    "code": "LeftBar",
-    "uri": "pages/LeftBar",
+    "code": "LeftPanel",
+    "uri": "pages/LeftPanel",
     "name": "左侧面板"
   },
   {
-    "code": "RightBar",
-    "uri": "pages/RightBar",
+    "code": "RightPanel",
+    "uri": "pages/RightPanel",
     "name": "右侧面板"
   },
   // {
@@ -31,7 +31,6 @@ Plat.pages = [
   // },
 ];
 
-Plat.tiandituKey = "01818ec5666329a82714298832c40278"; // 天地图密钥
 Plat.basemap = [{
   title: "蓝黑色中文中国基础地图",
   baseLayers: [{

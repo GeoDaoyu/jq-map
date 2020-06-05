@@ -3,8 +3,9 @@
  */
 define("src/index", [
   "pages/Map/index",
+  "pages/PageControl",
   "css!src/css/index"
-], function (OneMap) {
+], function (OneMap, PageControl) {
   const Widget = function (options) {
     this.options = $.extend({}, options);
     this._init();
@@ -23,6 +24,9 @@ define("src/index", [
           new Widget();
         });
       });
+      setTimeout(function() {
+        PageControl.render(0);
+      }, 1000);
     }
   }
   return Widget;

@@ -1,8 +1,8 @@
-define('pages/RightBar/RightBar', [
+define([
 	"template",
-	"text!./RightBar.art",
+	"text!./index.art",
 	"components/Chart/Pie/PieWithLegend",
-	"components/Title/Title",
+	"components/Title/index",
 	"components/Chart/Bar/Bar",
 	"components/Chart/Line/Line",
 	// "css!./RightBar"
@@ -17,43 +17,16 @@ define('pages/RightBar/RightBar', [
 	Widget.prototype = {
 		_init: function () {
 			this._render();
-			this.showBar();
 			this._bindEvent();
 		},
 		_render: function () {
 			var render = template.compile(Tpl);
 			var html = render();
 			$("#root").append(html);
-			this._setContent();
 		},
-		_setContent: function () {
-			new Title({
-				dom: '#R-0',
-				text: '贫困县分布',
-				subtext: '黄河流域附近'
-			});
-			new PieWithLegend({
-				dom: '#R-1',
-				height: '280px'
-			});
-			new Title({
-				dom: '#R-2',
-				text: '黄河流域行政区域',
-				subtext: '行政分区面积'
-			});
-			new Bar({
-				dom: '#R-3',
-				height: '280px'
-			});
-			new Title({
-				dom: '#R-4',
-				text: '黄河流域经济分析',
-				subtext: 'GDP生产'
-			});
-			new Line({
-				dom: '#R-5',
-				height: '200px'
-			});
+		setContent: function (func) {
+			func();
+			this.showBar();
 		},
 		_bindEvent: function () {
 			var that = this;

@@ -1,0 +1,30 @@
+<div class="main-menu">
+  <div id="mapcontent" class="main-menu-con">
+    {{each menus}}
+    <div class="menu-item">
+      <div class="menu-hd" data-index={{ $index }}>
+        <div class="menu-icon">
+          <embed src="src/pages/MenuTree/assets/menu-{{ $index }}.svg" type="image/svg+xml" />
+        </div>
+        <h2 class="menu-name">{{ $value.title }}</h2>
+        <i class="menu-arw"></i>
+      </div>
+      <div class="menu-bd">
+        <div class="menu-bd-con">
+          <ul class="switch-list">
+            {{each $value.layers}}
+            <li class="switch-item">
+              <div class="switch-name">{{ $value.title }}</div>
+              <div class="switch" data-id={{ $value.id }}>
+                <span class="switch-handle"></span>
+              </div>
+            </li>
+            {{/each}}
+          </ul>
+        </div>
+      </div>
+      <div class="menu-ft"></div>
+    </div>
+    {{/each}}
+  </div>
+</div>

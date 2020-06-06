@@ -1,16 +1,16 @@
-define("pages/Map/Map", [
+define([
   "esri/Map",
-  "esri/layers/WebTileLayer",
+  "esri/layers/TileLayer",
   "esri/views/MapView",
   "esri/layers/GeoJSONLayer",
   "esri/PopupTemplate",
   "utils/BubbleLayer",
   "template",
-  "text!pages/Map/Map.art",
-  "css!pages/Map/Map"
+  "text!pages/Map/index.art",
+  "css!pages/Map/index"
 ], function(
   Map,
-  WebTileLayer,
+  TileLayer,
   MapView,
   GeoJSONLayer,
   PopupTemplate,
@@ -75,11 +75,9 @@ define("pages/Map/Map", [
       const layers = [];
       this.basemap.forEach((v, i) => {
         v.baseLayers.forEach((v, i) => {
-          let tempLayer = new WebTileLayer({
+          let tempLayer = new TileLayer({
             id: v.id,
-            urlTemplate: `${v.url}&tk=${window.Plat.tiandituKey}`,
-            subDomains: ["t0"],
-            visible: v.visible
+            url: v.url,
           });
           layers.push(tempLayer);
         });

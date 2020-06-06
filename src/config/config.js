@@ -6,17 +6,22 @@ var Plat = {};
 Plat.pages = [
   {
     "code": "Header",
-    "uri": "pages/Header/Header",
+    "uri": "pages/Header",
     "name": "页眉"
   },
   {
-    "code": "LeftBar",
-    "uri": "pages/LeftBar/LeftBar",
+    "code": "MenuTree",
+    "uri": "pages/MenuTree",
+    "name": "菜单树"
+  },
+  {
+    "code": "LeftPanel",
+    "uri": "pages/LeftPanel",
     "name": "左侧面板"
   },
   {
-    "code": "RightBar",
-    "uri": "pages/RightBar/RightBar",
+    "code": "RightPanel",
+    "uri": "pages/RightPanel",
     "name": "右侧面板"
   },
   // {
@@ -26,20 +31,12 @@ Plat.pages = [
   // },
 ];
 
-Plat.tiandituKey = "01818ec5666329a82714298832c40278"; // 天地图密钥
 Plat.basemap = [{
-  title: "矢量", // 底图切换的文字说明
-  imageUrl: "basemap-vec.png", // 带后缀，方便图片文件替换
+  title: "蓝黑色中文中国基础地图",
   baseLayers: [{
-    id: "tdtVecLayer", // baseLayer的id，不可重复
-    type: "WebTileLayer", // baseLayer的类型，支持的类型有WebTileLayer, TileLayer, VectorTileLayer
-    url: "http://t0.tianditu.com/DataServer?T=vec_w&x={col}&y={row}&l={level}", // baseLayer的url 天地图矢量
-    initVisible: true // 初始化底图时的可见性，bool值
-  }, {
-    id: "tdtCvaLayer-vec",
-    type: "WebTileLayer",
-    url: "http://t0.tianditu.com/DataServer?T=cva_w&x={col}&y={row}&l={level}", // 天地图矢量注记
-    initVisible: true
+    id: "ChinaOnlineStreetPurplishBlue",
+    type: "TileLayer",
+    url: "http://cache1.arcgisonline.cn/arcgis/rest/services/ChinaOnlineStreetPurplishBlue/MapServer",
   }]
 }];
 

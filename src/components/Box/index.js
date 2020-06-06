@@ -1,7 +1,7 @@
-define('components/Box/Box', [
+define([
   "template",
-  "text!./Box.art",
-  "css!./Box"
+  "text!./index.art",
+  "css!./index"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({},options);

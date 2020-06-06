@@ -1,0 +1,16 @@
+<svg width="39" height="40" 
+  xmlns="http://www.w3.org/2000/svg" 
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <filter x="-25.9%" y="-25%" width="151.7%" height="150%" filterUnits="objectBoundingBox" id="a2">
+      <feOffset in="SourceAlpha" result="shadowOffsetOuter1"/>
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"/>
+      <feColorMatrix values="0 0 0 0 0.227572409 0 0 0 0 0.962684657 0 0 0 0 1 0 0 0 0.6 0" in="shadowBlurOuter1"/>
+    </filter>
+    <path d="M27.987 24.424s0 .191-.608.576c-3.244 3.076-7.909 5-12.978 5-5.475 0-10.343-2.115-13.79-5.77C0 23.463 0 22.885 0 21.925c0-.962.813-2.885 2.033-2.885 1.624 0 2.23 2.5 3.245 2.5 1.013 0 3.041-2.309 4.46-2.309 1.826 0 2.637 2.693 3.854 2.693 1.014 0 2.433-2.885 4.258-2.885 1.42 0 3.043 2.5 3.853 2.5.812 0 3.043-2.5 4.057-2.5 1.216 0 2.839 1.731 2.839 2.692.2 1.732-.612 2.694-.612 2.694v-.001zm-16.223-8.655c0-1.346 2.435-5 2.435-5s2.433 3.846 2.433 5c0 1.346-1.216 2.307-2.433 2.307-1.422 0-2.435-1.152-2.435-2.307zM27.987 3.654H16.632v5.384c0 .576-.407.96-1.015.96h-2.84c-.608 0-1.013-.384-1.013-.962V2.694C11.764 1.154 12.98 0 14.601 0h13.183c.608 0 1.013.385 1.013.962L29 2.692c0 .577-.405.962-1.015.962h.002z" id="b2"/>
+  </defs>
+  <g transform="translate(5 5)" fill="none" fill-rule="evenodd">
+    <use fill="#000" filter="url(#a2)" xlink:href="#b2"/>
+    <use fill="#1DE2EC" xlink:href="#b2"/>
+  </g>
+</svg>

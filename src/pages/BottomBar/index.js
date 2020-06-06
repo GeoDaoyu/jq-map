@@ -1,7 +1,7 @@
-define('pages/BottomBar/BottomBar', [
+define([
   "template",
-	"text!./BottomBar.art",
-	"components/Table/Table"
+	"text!./index.art",
+	"components/Table/index"
   // "css!./BottomBar"
 ], function (template, Tpl, Table) {
   var Widget = function (options) {

@@ -1,0 +1,61 @@
+define([
+  "./config",
+  "template",
+  "text!./index.art",
+  "css!./index"
+], function(config, template, Tpl) {
+  const Widget = function(options) {
+    this.options = $.extend({}, options);
+    this._init();
+  };
+
+  Widget.prototype = {
+    _init: function() {
+      this._render();
+      this._bindEvent();
+    },
+
+    _render: function() {
+      const data = {
+        menus: config
+      };
+      const render = template.compile(Tpl);
+      const html = render(data);
+      $("#root").append(html);
+    },
+
+    _bindEvent: function() {
+      $(".main-menu .menu-hd").on("click", function() {
+        const index = $(this).attr("data-index");
+        // 展开时才重新渲染两侧面板
+        if (
+          !$(this)
+            .parent()
+            .hasClass("is-active")
+        ) {
+          console.log(index);
+        }
+
+        $(this)
+          .parent()
+          .addClass("is-active")
+          .siblings()
+          .removeClass("is-active");
+      });
+      $(".main-menu .switch").on("tap click", function(e) {
+        e.stopPropagation();
+        $(this).toggleClass("is-active");
+        const id = $(this).attr("data-id");
+        if ($(this).hasClass("is-active")) {
+          console.log(id);
+          console.log(true);
+        } else {
+          console.log(id);
+          console.log(false);
+        }
+      });
+    },
+
+  };
+  return Widget;
+});

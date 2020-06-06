@@ -2,34 +2,31 @@
  * 系统入口
  */
 define("src/index", [
-  "pages/Map/Map",
-  "css!src/css/index",
-  // "css!src/css/common"
-], function (OneMap, lang) {
-  var Widget = function (options) {
+  "pages/Map/index",
+  "pages/PageControl",
+  "css!src/css/index"
+], function (OneMap, PageControl) {
+  const Widget = function (options) {
     this.options = $.extend({}, options);
     this._init();
   };
   Widget.prototype = {
     _init: function () {
-      var that = this;
       window.Plat.mapView = new OneMap().mapView;
-      window.Plat.mapView.when(function () {
-        that._initPages();
-        setTimeout(function () {
-          $("#loading-page").fadeOut("slow", function () {
-            $(this).remove();
-          });
-        }, 1000);
+      window.Plat.mapView.when(() => {
+        this._initPages();
       });
     },
     _initPages: function () {
-      var pages = window.Plat.pages;
-      $.each(pages, function (i, item) {
-        require([item.uri], function (Widget) {
+      const pages = window.Plat.pages;
+      pages.forEach((item) => {
+        require([`${item.uri}/index`], function (Widget) {
           new Widget();
         });
       });
+      setTimeout(function() {
+        PageControl.render(0);
+      }, 1000);
     }
   }
   return Widget;

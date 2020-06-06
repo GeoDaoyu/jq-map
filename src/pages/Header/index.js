@@ -1,7 +1,7 @@
-define('pages/Header/Header', [
+define([
   "template",
-  "text!./Header.art",
-  "css!./Header"
+  "text!./index.art",
+  "css!./index"
 ], function (template, Tpl) {
   var Widget = function (options) {
     this.options = $.extend({}, options);

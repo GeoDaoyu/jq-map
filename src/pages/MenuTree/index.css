@@ -1,11 +1,11 @@
 .main-menu {
   position: absolute;
-  top: 30px;
-  left: 922px;
+  top: 100px;
+  left: 350px;
   background: url(./assets/menu-center.png) center center repeat-y;
-  background-size: 320px 3px;
+  background-size: 160px 3px;
   background-clip: content-box;
-  width: 320px;
+  width: 160px;
   min-height: 300px;
   padding: 30px 0;
   transition: .3s linear all;
@@ -15,8 +15,8 @@
   content: '';
   position: absolute;
   top: -2px;
-  left: 10px;
-  width: 91px;
+  left: 5px;
+  width: 50px;
   height: 25px;
   background: url(./assets/menu-top-light.png);
   background-size: 100% 100%;
@@ -24,23 +24,27 @@
 .main-menu:after {
   content: '';
   position: absolute;
-  bottom: 15px;
-  left: -12px;
-  width: 308px;
+  bottom: 25px;
+  left: -6px;
+  width: 154px;
   height: 29px;
   background: url(./assets/menu-bottom-light.png);
   background-size: 100% 100%;
 }
+.main-menu h2 {
+  font-size: 16px;
+  padding-top: 10px;
+}
 .main-menu .main-menu-con {
   margin: -30px 0;
-  padding: 45px;
+  padding: 20px 30px;
   background-image: url(./assets/menu-top.png), url(./assets/menu-bottom.png);
-  background-size: 320px 129px,320px 234px;
+  background-size: 160px 129px,160px 234px;
   background-position: top center,bottom center;
   background-repeat: no-repeat;
 }
 .main-menu .menu-item {
-  width: 230px;
+  width: 115px;
   position: relative;
   margin-bottom: 20px;
   min-height: 44px;
@@ -56,7 +60,7 @@
   right: 0;
   height: 23px;
   background: url(./assets/menu-light.png);
-  background-size: 196px 23px;
+  background-size: 98px 23px;
 }
 .main-menu .menu-item.is-active .menu-arw {
   transform: rotate(180deg);
@@ -70,11 +74,11 @@
 .main-menu .menu-hd {
   height: 44px;
   line-height: 44px;
-  padding-left: 26px;
+  padding-left: 13px;
   font-size: 18px;
   color: rgba(255, 255, 255, 0.6);
   background: url(./assets/menu-hd.png) top center no-repeat;
-  background-size: 230px 35px;
+  background-size: 115px 35px;
   position: relative;
   z-index: 10;
   cursor: pointer;
@@ -83,22 +87,25 @@
   position: absolute;
   bottom: 0;
   left: 0;
-  width: 230px;
+  width: 115px;
   height: 9px;
   line-height: 9px;
   background: url(./assets/menu-ft.png) top center no-repeat;
-  background-size: 230px 9px;
+  background-size: 115px 9px;
 }
 .main-menu .menu-bd {
   background: url(./assets/menu-bd.png) center center repeat-y;
-  background-size: 230px 6px;
+  background-size: 115px 6px;
   padding-bottom: 9px;
   background-clip: content-box;
   display: none;
   margin-top: -9px;
 }
 .main-menu .menu-bd-con {
-  padding: 22px 12px 5px 12px;
+  padding: 22px 5px 5px 5px;
+}
+.main-menu .menu-bd-con ul{
+  padding: 0;
 }
 .main-menu .menu-arw {
   position: absolute;
@@ -112,10 +119,10 @@
 }
 .main-menu .menu-icon {
   position: absolute;
-  width: 40px;
-  height: 40px;
-  top: -20px;
-  left: -20px;
+  width: 20px;
+  height: 20px;
+  top: -18px;
+  left: -25px;
   text-align: center;
 }
 
@@ -144,14 +151,14 @@
 }
 
 .switch-list .switch-item {
-  height: 30px;
+  /* height: 30px; */
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 .switch-list .switch-name {
-  height: 30px;
-  line-height: 30px;
+  /* height: 30px;
+  line-height: 30px; */
   display: flex;
   align-items: center;
 }

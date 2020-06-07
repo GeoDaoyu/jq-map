@@ -2,7 +2,7 @@
   box-shadow: inset 0px 0px 30px 0px rgba(32, 116, 247, 0.3);
   border: 1px solid rgba(255, 255, 255, 0.4);
   position: relative;
-  margin: 5px 0;
+  margin: 5px 1px;
 }
 
 .box-item p {

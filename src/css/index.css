@@ -114,9 +114,23 @@ a:hover, a:focus {
   position: absolute;
   top: 48%;
   cursor: pointer;
+  z-index: 20;
 }
 
 .sideBar.left>.opration-handler:focus,
 .sideBar.left>.opration-handler:hover {
+  color: rgba(255, 255, 255, 1.0);
+}
+
+.sideBar.right > .opration-handler {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 18px;
+  left: -4px;
+  position: absolute;
+  top: 48%;
+  cursor: pointer;
+  z-index: 20;
+}
+.sideBar.right > .opration-handler:focus, .sideBar.right > .opration-handler:hover {
   color: rgba(255, 255, 255, 1.0);
 }

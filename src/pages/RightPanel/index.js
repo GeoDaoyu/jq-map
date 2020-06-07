@@ -13,7 +13,7 @@ define([
 	Widget.prototype = {
 		_init: function () {
 			this._render();
-			// this._bindEvent();
+			this._bindEvent();
 		},
 		_render: function () {
 			var render = template.compile(Tpl);

@@ -102,7 +102,7 @@
   margin-top: -9px;
 }
 .main-menu .menu-bd-con {
-  padding: 22px 5px 5px 5px;
+  padding: 15px 5px 5px 5px;
 }
 .main-menu .menu-bd-con ul{
   padding: 0;
@@ -152,6 +152,7 @@
 
 .switch-list .switch-item {
   /* height: 30px; */
+  padding-top: 5px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -159,6 +160,7 @@
 .switch-list .switch-name {
   /* height: 30px;
   line-height: 30px; */
+  font-size: 13px;
   display: flex;
   align-items: center;
 }

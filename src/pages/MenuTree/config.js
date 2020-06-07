@@ -6,7 +6,7 @@ define([], function () {
         {
           id: "air",
           source: "air.geojson",
-          title: "空气监测站",
+          title: "空气",
           popupTemplate: {
             title: "空气监测站: {站点名称}",
             content: "{*}",
@@ -15,7 +15,7 @@ define([], function () {
         {
           id: "air",
           source: "air.geojson",
-          title: "空气监测站",
+          title: "监测站",
           popupTemplate: {
             title: "空气监测站: {站点名称}",
             content: "{*}",
@@ -29,7 +29,7 @@ define([], function () {
         {
           id: "air",
           source: "air.geojson",
-          title: "空气监测站",
+          title: "监测站",
           popupTemplate: {
             title: "空气监测站: {站点名称}",
             content: "{*}",
@@ -38,7 +38,7 @@ define([], function () {
         {
           id: "air",
           source: "air.geojson",
-          title: "空气监测站",
+          title: "监测站",
           popupTemplate: {
             title: "空气监测站: {站点名称}",
             content: "{*}",

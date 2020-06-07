@@ -17,6 +17,7 @@ define([
     _init: function() {
       this._render();
       this._bindEvent();
+      $(".menu-hd").get(0).click();
     },
 
     _render: function() {

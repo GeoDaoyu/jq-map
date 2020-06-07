@@ -4,11 +4,12 @@ define([
   "components/Box/index",
   "components/Chart/Bar/Bar",
   "components/Chart/Line/Line",
+  "components/Chart/Pie/Doughnut",
   "components/Chart/Pie/PieWithLegend",
   "components/Chart/Pie/Rose",
   "components/Table/index",
   "components/Title/index"
-], function (LeftPanel, RightPanel, Box, Bar, Line, PieWithLegend, Rose, Table, Title) {
+], function (LeftPanel, RightPanel, Box, Bar, Line, Doughnut, PieWithLegend, Rose, Table, Title) {
   var Widget = function (options) {
     this.leftPanel = new LeftPanel();
     this.rightPanel = new RightPanel();
@@ -36,7 +37,7 @@ define([
     _menu0: function () {
       new Title({
         dom: "#L-0",
-        text: "黄河流域综合数据",
+        text: "沱江流域综合数据",
         subtext: "2019 来源百度",
       });
       new Box({
@@ -76,7 +77,7 @@ define([
       });
       new Title({
         dom: "#L-2",
-        text: "黄河流域水质分布",
+        text: "沱江流域水质分布",
         subtext: "2017年统计数据",
       });
       new Rose({
@@ -86,7 +87,7 @@ define([
       new Title({
         dom: "#L-4",
         text: "水功能区达标情况",
-        subtext: "2017年黄河流域重要水功能区",
+        subtext: "2017年沱江流域重要水功能区",
       });
       new Table({
         dom: "#L-5",
@@ -107,7 +108,7 @@ define([
       new Title({
         dom: "#R-0",
         text: "贫困县分布",
-        subtext: "黄河流域附近",
+        subtext: "沱江流域附近",
       });
       new PieWithLegend({
         dom: "#R-1",
@@ -115,7 +116,7 @@ define([
       });
       new Title({
         dom: "#R-2",
-        text: "黄河流域行政区域",
+        text: "沱江流域行政区域",
         subtext: "行政分区面积",
       });
       new Bar({
@@ -124,7 +125,7 @@ define([
       });
       new Title({
         dom: "#R-4",
-        text: "黄河流域经济分析",
+        text: "沱江流域经济分析",
         subtext: "GDP生产",
       });
       new Line({
@@ -135,7 +136,7 @@ define([
     _menu1: function () {
       new Title({
         dom: "#L-0",
-        text: "X1",
+        text: "重大专项简介",
         subtext: "2019 来源百度",
       });
 
@@ -148,8 +149,12 @@ define([
     _menu2: function () {
       new Title({
         dom: "#L-0",
-        text: "X2",
+        text: "生态环境基础数据",
         subtext: "2019 来源百度",
+      });
+      new Doughnut({
+        dom: "#L-3",
+        height: "210px",
       });
 
       new Title({
@@ -161,7 +166,7 @@ define([
     _menu3: function () {
       new Title({
         dom: "#L-0",
-        text: "X3",
+        text: "基础检测数据",
         subtext: "2019 来源百度",
       });
 
@@ -174,7 +179,7 @@ define([
     _menu4: function () {
       new Title({
         dom: "#L-0",
-        text: "X4",
+        text: "人工智能评价决策预警",
         subtext: "2019 来源百度",
       });
 
@@ -187,7 +192,7 @@ define([
     _menu5: function () {
       new Title({
         dom: "#L-0",
-        text: "X5",
+        text: "生态经济精细化评价",
         subtext: "2019 来源百度",
       });
 

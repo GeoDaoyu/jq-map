@@ -2,10 +2,14 @@ define([
   "./config",
   "template",
   "text!./index.art",
+  "./LayerControl",
+  "./PageControl",
   "css!./index"
-], function(config, template, Tpl) {
+], function(config, template, Tpl, LayerControl, PageControl) {
   const Widget = function(options) {
     this.options = $.extend({}, options);
+    this.layerControl = new LayerControl();
+    this.pageControl = new PageControl();
     this._init();
   };
 
@@ -25,6 +29,7 @@ define([
     },
 
     _bindEvent: function() {
+      const that = this;
       $(".main-menu .menu-hd").on("click", function() {
         const index = $(this).attr("data-index");
         // 展开时才重新渲染两侧面板
@@ -33,7 +38,8 @@ define([
             .parent()
             .hasClass("is-active")
         ) {
-          console.log(index);
+          that.pageControl.render(index);
+          that.pageControl.show();
         }
 
         $(this)
@@ -55,7 +61,6 @@ define([
         }
       });
     },
-
   };
   return Widget;
 });

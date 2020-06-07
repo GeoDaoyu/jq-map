@@ -3,9 +3,10 @@
  */
 define("src/index", [
   "pages/Map/index",
-  "pages/PageControl",
+  "pages/Header/index",
+  "pages/MenuTree/index",
   "css!src/css/index"
-], function (OneMap, PageControl) {
+], function (OneMap, Header, MenuTree) {
   const Widget = function (options) {
     this.options = $.extend({}, options);
     this._init();
@@ -18,15 +19,8 @@ define("src/index", [
       });
     },
     _initPages: function () {
-      const pages = window.Plat.pages;
-      pages.forEach((item) => {
-        require([`${item.uri}/index`], function (Widget) {
-          new Widget();
-        });
-      });
-      setTimeout(function() {
-        PageControl.render(0);
-      }, 1000);
+      new Header();
+      new MenuTree();
     }
   }
   return Widget;

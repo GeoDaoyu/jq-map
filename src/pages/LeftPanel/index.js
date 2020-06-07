@@ -1,12 +1,8 @@
 define([
   "template",
   "text!./index.art",
-  "components/Title/index",
-  "components/Table/index",
-  "components/Box/index",
-  "components/Chart/Pie/Rose",
   // "css!./LeftBar"
-], function(template, Tpl, Title, Table, Box, Rose) {
+], function(template, Tpl) {
   var Widget = function(options) {
     this.options = $.extend({}, options);
     this.dom = "#leftContent";
@@ -24,12 +20,6 @@ define([
       var render = template.compile(Tpl);
       var html = render();
       $("#root").append(html);
-      this._setContent();
-    },
-
-    _setContent: function(func) {
-      func();
-			this.showBar();
     },
 
     _bindEvent: function() {
@@ -48,7 +38,7 @@ define([
       });
     },
 
-    showBar: function() {
+    show: function() {
       $(".sideBar.left")
         .removeClass("opacity0")
         .removeClass("fadeOutLeft")

@@ -1,7 +1,7 @@
 /**
  * line
  */
-define("components/Chart/Line/Line", ["utils/Chart", "utils/ajax"], function(Chart, Ajax) {
+define("components/Chart/Line/Line", ["utils/Chart", "utils/Ajax"], function(Chart, Ajax) {
   var Widget = function(options) {
     this.options = $.extend({}, options);
     this._init();

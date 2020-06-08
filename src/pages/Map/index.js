@@ -2,9 +2,6 @@ define([
   "esri/Map",
   "esri/layers/TileLayer",
   "esri/views/MapView",
-  "esri/layers/GeoJSONLayer",
-  "esri/PopupTemplate",
-  "utils/BubbleLayer",
   "template",
   "text!pages/Map/index.art",
   "css!pages/Map/index"
@@ -12,9 +9,6 @@ define([
   Map,
   TileLayer,
   MapView,
-  GeoJSONLayer,
-  PopupTemplate,
-  BubbleLayer,
   template,
   Tpl
 ) {
@@ -50,11 +44,6 @@ define([
           baseLayers
         }
       });
-      var geojsonLayers = this._initGeoJSONLayers();
-      map.addMany(geojsonLayers);
-
-      var bubbleLayer = this._initBubbleLayer();
-      map.add(bubbleLayer);
 
       this.mapView = new MapView({
         container: this.domId,
@@ -83,35 +72,7 @@ define([
         });
       });
       return layers;
-    },
-    /**
-     * 初始化 GeoJSON图层
-     */
-    _initGeoJSONLayers: function() {
-      const layers = [];
-      this.geojson.forEach((v, i) => {
-        let popupTemplate = new PopupTemplate({
-          title: v.popupTemplate.title,
-          content: v.popupTemplate.content
-        });
-        let tempLayer = new GeoJSONLayer({
-          id: v.id,
-          url: `./servers/${v.source}`,
-        });
-        layers.push(tempLayer);
-      });
-      return layers;
-    },
-    /**
-     * 初始化 自定义涟漪图层
-     */
-    _initBubbleLayer: function() {
-      let layer = new BubbleLayer({
-        id: 'bubble'
-      });
-      return layer;
     }
-
   };
   return Widget;
 });

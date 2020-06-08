@@ -8,7 +8,7 @@ define([
 ], function(config, template, Tpl, LayerControl, PageControl) {
   const Widget = function(options) {
     this.options = $.extend({}, options);
-    this.layerControl = new LayerControl();
+    this.layerControl = new LayerControl(config);
     this.pageControl = new PageControl();
     this._init();
   };
@@ -52,14 +52,9 @@ define([
       $(".main-menu .switch").on("tap click", function(e) {
         e.stopPropagation();
         $(this).toggleClass("is-active");
-        const id = $(this).attr("data-id");
-        if ($(this).hasClass("is-active")) {
-          console.log(id);
-          console.log(true);
-        } else {
-          console.log(id);
-          console.log(false);
-        }
+        const index = $(this).attr("data-index");
+        const active = $(this).hasClass("is-active");
+        that.layerControl.visibleLayer(index, active);
       });
     },
   };

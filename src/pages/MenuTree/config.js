@@ -4,6 +4,7 @@ define([], function () {
       title: "流域概况",
       layers: [
         {
+          type: "GeoJSONLayer",
           id: "air",
           source: "air.geojson",
           title: "空气",
@@ -13,13 +14,9 @@ define([], function () {
           },
         },
         {
-          id: "air",
-          source: "air.geojson",
-          title: "监测站",
-          popupTemplate: {
-            title: "空气监测站: {站点名称}",
-            content: "{*}",
-          },
+          type: "BubbleLayer",
+          id: "b",
+          title: "圆圈",
         },
       ],
     },

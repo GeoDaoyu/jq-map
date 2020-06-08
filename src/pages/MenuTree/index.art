@@ -12,10 +12,10 @@
       <div class="menu-bd">
         <div class="menu-bd-con">
           <ul class="switch-list">
-            {{each $value.layers}}
+            {{each $value.layers layer index}}
             <li class="switch-item">
-              <div class="switch-name">{{ $value.title }}</div>
-              <div class="switch" data-id={{ $value.id }}>
+              <div class="switch-name">{{ layer.title }}</div>
+              <div class="switch" data-index={{ $index }}-{{ index }}>
                 <span class="switch-handle"></span>
               </div>
             </li>

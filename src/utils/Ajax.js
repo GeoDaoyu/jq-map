@@ -6,7 +6,8 @@ define([], function() {
     fetchData: function(url, data) {
       return $.ajax({
         url,
-        data
+        data,
+        type: 'get'
       });
     }
   }

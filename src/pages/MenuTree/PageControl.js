@@ -4,12 +4,13 @@ define([
   "components/Box/index",
   "components/Chart/Bar/Bar",
   "components/Chart/Line/Line",
+  "components/Chart/Line/WaterQuality",
   "components/Chart/Pie/Doughnut",
   "components/Chart/Pie/PieWithLegend",
   "components/Chart/Pie/Rose",
   "components/Table/index",
   "components/Title/index"
-], function (LeftPanel, RightPanel, Box, Bar, Line, Doughnut, PieWithLegend, Rose, Table, Title) {
+], function (LeftPanel, RightPanel, Box, Bar, Line, WaterQuality, Doughnut, PieWithLegend, Rose, Table, Title) {
   var Widget = function (options) {
     this.leftPanel = new LeftPanel();
     this.rightPanel = new RightPanel();
@@ -174,6 +175,26 @@ define([
         dom: "#R-0",
         text: "X3",
         subtext: "2019 来源百度",
+      });
+      new WaterQuality({
+        dom: "#R-1",
+        height: "200px",
+        search: "day"
+      });
+      new WaterQuality({
+        dom: "#R-2",
+        height: "200px",
+        search: "week"
+      });
+      new WaterQuality({
+        dom: "#R-3",
+        height: "200px",
+        search: "month"
+      });
+      new WaterQuality({
+        dom: "#R-4",
+        height: "200px",
+        search: "year"
       });
     },
     _menu4: function () {

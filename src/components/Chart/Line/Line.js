@@ -30,7 +30,6 @@ define("components/Chart/Line/Line", ["utils/Chart", "utils/Ajax"], function(Cha
       });
     },
     _setOption: function(data) {
-      console.log(data);
       var option = {
         grid: {
           //整个坐标图

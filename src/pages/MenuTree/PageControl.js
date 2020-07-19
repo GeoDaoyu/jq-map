@@ -1,6 +1,7 @@
 define([
   "pages/LeftPanel/index",
   "pages/RightPanel/index",
+  "pages/BottomPanel/index",
   "components/Box/index",
   "components/Chart/Bar/Bar",
   "components/Chart/Line/Line",
@@ -10,10 +11,11 @@ define([
   "components/Chart/Pie/Rose",
   "components/Table/index",
   "components/Title/index"
-], function (LeftPanel, RightPanel, Box, Bar, Line, WaterQuality, Doughnut, PieWithLegend, Rose, Table, Title) {
+], function (LeftPanel, RightPanel, BottomPanel, Box, Bar, Line, WaterQuality, Doughnut, PieWithLegend, Rose, Table, Title) {
   var Widget = function (options) {
     this.leftPanel = new LeftPanel();
     this.rightPanel = new RightPanel();
+    this.bottomPanel = new BottomPanel();
   };
 
   Widget.prototype = {
@@ -34,6 +36,7 @@ define([
     show: function () {
       this.leftPanel.show();
       this.rightPanel.show();
+      // this.bottomPanel.show();
     },
     _menu0: function () {
       new Title({
